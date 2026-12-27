@@ -18,7 +18,7 @@
   nixpkgs.config.allowUnfree = true;
   nixpkgs.config.permittedInsecurePackages = [ "electron-41.10.7" ];
 
-  programs.nix-ld.libraries = true;
+  programs.nix-ld.enable = true;
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
   nix.settings.keep-outputs = true;

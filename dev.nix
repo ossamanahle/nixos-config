@@ -24,6 +24,7 @@
   opencode
   tree-sitter
   unzip
+  zip
   awscli2
   ssm-session-manager-plugin
   stow

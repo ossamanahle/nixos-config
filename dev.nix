@@ -6,6 +6,7 @@
   bat
   atuin
   git
+  gh
   tmux
   starship
   docker
